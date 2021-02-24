@@ -12,4 +12,4 @@ Expert vs. Random:
 * Player 1 won 3131 times: 0.3131
 * It was a draw 448 times: 0.0448
 
-While the expert AI is winning more than the random, there are some quirks I notice in testing which I'm trying to smooth out. The move I expect to happen on the AI's first turn is not what it chooses, despite that being what the first return is meant to do.
+While the expert AI is winning more than the random, there are some quirks I notice in testing which I'm trying to smooth out. The move I expect to happen on the AI's first turn is not what it chooses, despite that being what the first return is meant to do. It appears to choose the pit furthest from the store on turn one every time.
